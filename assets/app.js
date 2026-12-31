@@ -829,6 +829,33 @@
         } else {
           DN.copyText(shareUrl2).then(function () { DN.toast('공유 링크를 복사했어요.'); });
         }
+      } else if (action === 'copy-ai-prompt') {
+        var promptEl = $('#aiPromptText');
+        if (!promptEl) return;
+        var promptText = promptEl.textContent.trim();
+        var feedback = $('#aiCopyFeedback');
+        var originalLabel = t.textContent;
+        var done = function () {
+          t.textContent = '✅ 복사됐어요';
+          if (feedback) feedback.textContent = '복사됐어요! 내 AI에 붙여넣으세요.';
+          DN.toast('AI 맡기기 프롬프트를 복사했어요.');
+          setTimeout(function () {
+            t.textContent = originalLabel;
+            if (feedback) feedback.textContent = '';
+          }, 2600);
+        };
+        // DN.copyText: navigator.clipboard.writeText 우선, 실패 시 textarea fallback (common.js)
+        DN.copyText(promptText).then(done).catch(function () {
+          var ta = document.createElement('textarea');
+          ta.value = promptText;
+          ta.setAttribute('readonly', '');
+          ta.style.cssText = 'position:fixed;top:-1000px;left:-1000px;opacity:0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        });
       } else if (action === 'outbound') {
         track('outbound_click', { event_id: id });
       } else if (action === 'view-tab') {
