@@ -701,3 +701,8 @@ html[data-theme="dark"]{--tab-active-bg:#ff8154;--tab-active-ink:#23120a}
   .ai-card { grid-template-columns: minmax(0, 1fr); padding: 22px 18px; }
   .ai-actions .btn { width: 100%; white-space: normal; }
 }
+
+/* sister-tabs-8: 8개 탭 가로 스크롤 */
+.sister-tabs-inner{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sister-tabs-inner::-webkit-scrollbar{display:none}
+.sister-tab{flex:1 0 auto;padding:0 10px}
