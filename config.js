@@ -10,7 +10,7 @@ window.DEUKTEM_CONFIG = {
   /* ── 사이트 기본 정보 ─────────────────────────────────────────────── */
   SITE_NAME: "득템노트",
   // 배포 후 실제 주소로 바꾸세요. (canonical · OG · 공유 링크에 사용)
-  SITE_URL: "https://deuktemnote.kr",
+  SITE_URL: "https://ondj2022-cell.github.io/deuktem-note",
 
   /* ── Google AdSense ───────────────────────────────────────────────── */
   // 예: "ca-pub-1234567890123456"  (비우면 '광고 영역' 안내만 표시)
@@ -80,7 +80,7 @@ window.DEUKTEM_CONFIG = {
   GA4_MEASUREMENT_ID: "",
 
   /* ── 운영 · 저장소 설정 ───────────────────────────────────────────── */
-  CONTACT_EMAIL: "contact@deuktemnote.kr",
+  CONTACT_EMAIL: "ondj2022@gmail.com",
   DATA_PATH: "data/events.json",
   // 내 응모 상태 저장 키 (localStorage)
   APPLICATIONS_STORAGE_KEY: "deuktemNote.applications.v1",

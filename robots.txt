@@ -3,4 +3,4 @@ Allow: /
 Disallow: /*?event=
 Disallow: /*?view=
 
-Sitemap: https://deuktemnote.kr/sitemap.xml
+Sitemap: https://ondj2022-cell.github.io/deuktem-note/sitemap.xml
