@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /*?event=
+Disallow: /*?view=
+
+Sitemap: https://deuktemnote.kr/sitemap.xml
