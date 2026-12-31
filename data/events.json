@@ -2,11 +2,11 @@
   "meta": {
     "site": "득템노트",
     "title": "공짜 경품·이벤트 응모 노트 (2027-01-01 새벽 KST 스냅샷)",
-    "updatedAt": "2027-01-01T02:31:58+09:00",
+    "updatedAt": "2027-01-01T03:09:58+09:00",
     "dateLabel": "2027년 1월 1일 금요일",
     "dataType": "snapshot",
     "dataNotice": "2027-01-01 새벽(KST) 기준 각 기관의 공식 이벤트 페이지와 응모 폼을 확인해 정리한 참고용 스냅샷입니다. 마감 시각·경품·발표일은 주최 기관 사정에 따라 바뀔 수 있으니 응모 전 공식 페이지에서 한 번 더 확인하세요.",
-    "totalEvents": 22,
+    "totalEvents": 47,
     "sources": [
       {
         "name": "기관 공식 누리집 이벤트·공지 페이지",
@@ -69,6 +69,304 @@
   ],
   "events": [
     {
+      "id": "hallym-health-bingo-2027",
+      "title": "2027 새해맞이 건강습관 빙고 댓글 이벤트",
+      "org": "한림대학교의료원",
+      "category": "coffee",
+      "prize": "메가MGC커피 아이스 아메리카노",
+      "winnerCount": 50,
+      "drawType": "추첨",
+      "deadline": "2027-01-01T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-08",
+      "announceNote": null,
+      "minutes": 1,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DhFKxzuifkK/",
+      "hint": null,
+      "summary": "공식 인스타그램 게시물의 건강습관 빙고에서 한 줄을 골라 번호와 새해 포부를 댓글로 남기는 이벤트입니다. 50명에게 메가MGC커피 아이스 아메리카노를 추첨으로 보냅니다.",
+      "howTo": [
+        "한림대의료원 공식 인스타그램(@humc_health)을 팔로우합니다.",
+        "빙고 한 줄의 번호(예: 258)와 건강 포부를 댓글로 남깁니다."
+      ],
+      "tips": [
+        "마감이 2027년 1월 1일 오늘이라 바로 참여하세요.",
+        "발표는 2027년 1월 8일입니다."
+      ],
+      "caution": "인스타그램 계정으로 팔로우·댓글 작성이 필요합니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "incheon-transit-highlights-survey",
+      "title": "2026년 인천교통공사 Highlights Report 의견 조사",
+      "org": "인천교통공사",
+      "category": "coffee",
+      "prize": "스타벅스 모바일 교환권 1만원",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-03T23:30:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "페이지에 발표일 미표기",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://form.naver.com/response/3MpgPjaaFIb",
+      "hint": null,
+      "summary": "인천교통공사가 올해 이룬 성과 중 기억에 남는 것 3가지와 앞으로 기대되는 사업을 골라 의견을 남기는 설문입니다. 10명에게 스타벅스 1만원 모바일 교환권을 추첨 지급합니다.",
+      "howTo": [
+        "전반적인 경영성과 평가와 우수한 성과 3개, 기대되는 사업 3개를 고릅니다.",
+        "두 개의 서술형 문항에 의견을 적습니다.",
+        "성명·연락처를 입력하고 개인정보 동의(수집·이용 및 제3자 제공)에 체크합니다."
+      ],
+      "tips": [
+        "서술형 문항은 구체적으로 적을수록 완성도가 높아집니다.",
+        "개인정보 수집·이용과 제3자 제공 동의 두 항목이 모두 필수입니다."
+      ],
+      "caution": "발표일은 폼에 따로 적혀 있지 않습니다. 2027년 1월 3일 23:30 마감.",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "gimhae-airport-destination-quiz",
+      "title": "김해공항 취항지 퀴즈 이벤트",
+      "org": "김해국제공항",
+      "category": "coffee",
+      "prize": "스타벅스 베이글+아메리카노 기프티콘",
+      "winnerCount": 5,
+      "drawType": "추첨",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-06",
+      "announceNote": null,
+      "minutes": 1,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DhCfg-IvQjZ/",
+      "hint": "정답 '가고시마' — 사쿠라지마 화산과 모래찜질 온천으로 유명한 규슈 남단 도시",
+      "summary": "김해공항에서 출발하는 항공편의 숨은 취항지를 힌트로 맞히는 퀴즈입니다. 정답 댓글 참여자 중 5명에게 스타벅스 베이글+아메리카노 기프티콘을 보냅니다.",
+      "howTo": [
+        "김해공항 공식 인스타그램(@gimhaeairport_official)을 팔로우합니다.",
+        "게시물 힌트를 보고 취항지 정답을 댓글로 남깁니다."
+      ],
+      "tips": [
+        "힌트는 사쿠라지마 화산·모래찜질 온천·고구마·규슈 남단입니다.",
+        "마감은 2027년 1월 3일, 발표는 1월 6일입니다."
+      ],
+      "caution": "인스타그램 계정으로 팔로우·댓글 작성이 필요합니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "42gyeongsan-sns-survey",
+      "title": "2026 하반기 42경산 SNS 만족도 조사",
+      "org": "경산이노베이션아카데미(42경산)",
+      "category": "giftcard",
+      "prize": "네이버페이 모바일 상품권 5,000원권",
+      "winnerCount": 20,
+      "drawType": "추첨",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-06",
+      "announceNote": null,
+      "minutes": 3,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DhSA3FxE-5O/",
+      "hint": null,
+      "summary": "42경산 공식 SNS 만족도를 묻는 설문입니다. 공식 SNS 1개 이상을 팔로우하고 인증 화면을 캡처해 제출하면 20명에게 네이버페이 5천원권을 추첨으로 보냅니다.",
+      "howTo": [
+        "42경산 공식 SNS 중 1개 이상을 팔로우하고 화면을 캡처합니다.",
+        "공식 게시물의 네이버폼(https://naver.me/Gqf3eYIV)에서 설문에 답하고 캡처를 제출합니다."
+      ],
+      "tips": [
+        "마감은 2027년 1월 3일, 발표는 1월 6일입니다.",
+        "경품은 폼에 적은 전화번호로 발송됩니다."
+      ],
+      "caution": "SNS 팔로우 인증 캡처 제출이 필요합니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "daegu-weekly-quiz-385",
+      "title": "금주의 QUIZ 제385회 — 2027년 대구형 대중교통 요금 할인제 이름은?",
+      "org": "대구광역시",
+      "category": "giftcard",
+      "prize": "모바일 상품권 5천원",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-04",
+      "announceNote": "매주 월요일 발표 (1월 4일 예상)",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+      "hint": "정답 '패스' — D-패스",
+      "summary": "대구광역시가 매주 내는 금주의 QUIZ 제385회입니다. 2027년 대구형 대중교통 요금 할인제의 이름을 맞히면 10명에게 모바일 상품권 5천원을 보냅니다.",
+      "howTo": [
+        "대구시 뉴스룸에서 관련 기사를 찾아 정답을 확인합니다.",
+        "동의 후 성명·성별·연령대·휴대폰·거주지를 입력합니다."
+      ],
+      "tips": [
+        "정답은 '패스', 기사에서 'D-패스'로 확인됩니다.",
+        "추첨 결과는 다음 주 월요일(2027년 1월 4일)에 발표됩니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "klid-initial-quiz",
+      "title": "한국지역정보개발원 초성퀴즈 이벤트",
+      "org": "한국지역정보개발원",
+      "category": "food",
+      "prize": "도미노피자 기프트콘",
+      "winnerCount": 6,
+      "drawType": "추첨",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "발표일 미표기",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
+      "hint": "정답 '에이전틱 워크플로'",
+      "summary": "한국지역정보개발원이 공개한 초성 퀴즈입니다. 초성을 풀어 키워드를 적으면 6명에게 도미노피자 기프트콘을 보냅니다.",
+      "howTo": [
+        "초성과 힌트를 보고 키워드를 맞힙니다.",
+        "정답과 연락처를 입력해 제출합니다."
+      ],
+      "tips": [
+        "정답은 '에이전틱 워크플로'입니다.",
+        "당첨자는 6명이라 정답을 정확히 확인하는 것이 중요합니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "youth-gambling-prevention-quiz",
+      "title": "청소년 도박 예방 웹드라마 시청자 퀴즈 이벤트",
+      "org": "강원특별자치도교육청 · 강원경찰청",
+      "category": "giftcard",
+      "prize": "네이버페이 1만원권",
+      "winnerCount": 100,
+      "drawType": "추첨",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-05",
+      "announceNote": "별도 발표 없이 개별 발송 (안내문 1월 5일 · 제출 문구 12월 31일)",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+      "hint": "정답 300만 원 · 꽁머니 · 돈 걸고 승패 나누기 · 보호자·전문기관에 도움 요청 · 1336",
+      "summary": "청소년 도박 예방 웹드라마를 본 뒤 푸는 5문항 퀴즈입니다. 거주지가 강원 지역이 아니어도 참여할 수 있고, 100명에게 네이버페이 1만원권을 보냅니다.",
+      "howTo": [
+        "웹드라마를 보고 5문항 정답을 고릅니다.",
+        "연령·거주지·시청 경로를 선택합니다.",
+        "성명·휴대전화번호를 입력하고 제출합니다."
+      ],
+      "tips": [
+        "정답은 '300만 원', '꽁머니', '돈 걸고 승패 나누기', '보호자·전문기관에 도움 요청', '1336'입니다.",
+        "당첨자 발표 없이 2027년 1월 5일경 개별 문자로 발송됩니다."
+      ],
+      "caution": "폼 안내문과 제출 완료 문구의 발송일이 달라 12월 31일~1월 5일 사이에 문자를 확인하세요.",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "visitbusan-winter-prescription",
+      "title": "올 겨울, 나에게 필요한 부산처방은?",
+      "org": "부산관광공사(비짓부산)",
+      "category": "goods",
+      "prize": "부산 온기 꾸러미(부기 파우치·때타월·핸드타월·비누·괄사)",
+      "winnerCount": 150,
+      "drawType": "추첨",
+      "deadline": "2027-01-04T23:55:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-07",
+      "announceNote": null,
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": true,
+      "url": "https://form.naver.com/response/1I1QjQVzdER",
+      "hint": null,
+      "summary": "비짓부산 겨울관광 특화페이지에서 온천·미식·야경 중 마음에 드는 처방과 가보고 싶은 장소, 이유를 한 줄로 남기는 이벤트입니다. 150명에게 부산 온기 꾸러미를 추첨으로 보냅니다.",
+      "howTo": [
+        "비짓부산 'Warm Up in Busan' 특화페이지에서 처방을 고릅니다.",
+        "네이버폼에 가보고 싶은 장소와 이유, 이름·연락처·주소를 입력합니다."
+      ],
+      "tips": [
+        "특화페이지에 소개된 장소 중에서 골라야 추첨 대상입니다.",
+        "마감은 2027년 1월 4일 23:55, 발표는 1월 7일입니다."
+      ],
+      "caution": "실물 경품이라 주소 입력이 필요하고, 같은 배송지 중복 응모는 1명만 추첨 대상입니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "nise-data-system-naming",
+      "title": "「특수교육 실태조사 데이터 활용 시스템」 명칭 공모전",
+      "org": "국립특수교육원",
+      "category": "giftcard",
+      "prize": "최우수 20만원 · 우수 5만원 상품권",
+      "winnerCount": null,
+      "drawType": "공모",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-11",
+      "announceNote": "2027년 1월 11일 발표",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://sv.nise.go.kr/AAABcA",
+      "hint": null,
+      "summary": "특수교육 실태조사 데이터를 누구나 쉽게 활용할 수 있게 만드는 시스템의 새 이름을 짓는 공모전입니다. 최우수 20만원, 우수 5만원 상품권을 줍니다.",
+      "howTo": [
+        "시스템의 취지와 활용 대상을 살펴봅니다.",
+        "이름과 그 이유를 3문항에 맞게 작성합니다.",
+        "성명·연락처를 입력하고 제출합니다."
+      ],
+      "tips": [
+        "10자 안팎의 쉬운 우리말 이름이 눈에 띕니다.",
+        "결과는 2027년 1월 11일에 발표됩니다."
+      ],
+      "caution": "중복·금지어 조건을 확인하고 개인정보 수집·이용에 동의해야 합니다.",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "gwangju-mudol-webzine-survey",
+      "title": "웹진 「무돌씨의 마르지 않는 샘」 2026년 만족도 조사",
+      "org": "광주인재평생교육진흥원",
+      "category": "food",
+      "prize": "배달의민족 5만원권·올리브영 1만원권·커피 쿠폰",
+      "winnerCount": 220,
+      "drawType": "추첨",
+      "deadline": "2027-01-05T23:30:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-11",
+      "announceNote": "개별 문자",
+      "minutes": 5,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://form.naver.com/response/KPHI7f3KADj",
+      "hint": null,
+      "summary": "웹진 만족도를 묻는 설문입니다. 배달의민족 5만원권 10명, 올리브영 1만원권 10명, 커피 쿠폰 200명 등 총 220명에게 경품을 추첨으로 보냅니다.",
+      "howTo": [
+        "네이버폼에서 웹진 만족도 문항에 답합니다.",
+        "개인정보 수집·이용 및 제3자 제공 동의 후 연락처를 입력합니다."
+      ],
+      "tips": [
+        "문항이 많아 5분 이상 여유를 두세요.",
+        "마감은 2027년 1월 5일 23:30, 발표는 1월 11일 개별 문자입니다."
+      ],
+      "caution": "개인정보 제3자 제공 동의(제공받는 자 ㈜상상오)가 필수입니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
       "deadlineNote": null,
       "announceDate": null,
       "announceNote": "2027년 1월 중 개별 안내",
@@ -98,33 +396,213 @@
       ]
     },
     {
+      "id": "kiat-itube-satisfaction-2nd",
+      "title": "2026 i-Tube 2차 만족도 조사 이벤트",
+      "org": "한국산업기술진흥원(KIAT)",
+      "category": "food",
+      "prize": "이삭토스트 1만원권",
+      "winnerCount": 60,
+      "drawType": "추첨",
+      "deadline": "2027-01-06T23:59:00+09:00",
       "deadlineNote": null,
-      "announceDate": "2027-01-13",
-      "announceNote": "개별 연락",
+      "announceDate": "2027-01-08",
+      "announceNote": null,
       "minutes": 3,
       "loginRequired": false,
       "addressRequired": false,
+      "url": "https://www.instagram.com/p/Dhkwz-mExZC/",
       "hint": null,
-      "caution": "중복 참여는 지양해 달라는 안내가 있습니다.",
-      "addedAt": "2027-01-01",
-      "id": "mmca-my-exhibition-awards-2026",
-      "title": "2026 나만의 전시 어워즈",
-      "org": "국립현대미술관",
-      "category": "giftcard",
-      "prize": "다이소 모바일 금액권 3,000원권",
-      "winnerCount": 100,
-      "drawType": "추첨",
-      "deadline": "2027-01-10T23:59:00+09:00",
-      "url": "https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503",
-      "summary": "국립현대미술관 전시 중 각 시상 부문에 어울리는 전시를 직접 골라 응모하는 투표형 이벤트입니다. 참여자 중 100명을 추첨해 다이소 모바일 금액권 3천 원권을 보냅니다.",
+      "summary": "KIAT i-Tube 홍보 콘텐츠 만족도와 앞으로 보고 싶은 콘텐츠를 묻는 설문입니다. 60명에게 이삭토스트 1만원권을 추첨으로 보냅니다.",
       "howTo": [
-        "공식 페이지에서 '응모하기' 버튼을 누릅니다.",
-        "각 시상 부문에 어울리는 전시를 골라 답변을 제출합니다."
+        "공식 게시물 프로필 링크의 설문폼으로 들어갑니다.",
+        "콘텐츠 만족도 문항에 답하고 경품 응모 정보를 입력합니다."
       ],
       "tips": [
-        "전시를 안 봤어도 제목·소개를 보고 골라 응모할 수 있습니다.",
-        "마감은 2027년 1월 10일, 발표는 1월 13일 개별 연락입니다."
-      ]
+        "마감은 2027년 1월 6일, 발표는 1월 8일입니다.",
+        "기간 중 1인 1회 참여입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "incheon-edu-nachimban-quiztalk",
+      "title": "월간 건강관리·감염병 소식지 「나침반」 12월호 퀴즈톡",
+      "org": "인천광역시교육청",
+      "category": "giftcard",
+      "prize": "편의점 기프티콘 5,000원",
+      "winnerCount": 20,
+      "drawType": "추첨",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-13",
+      "announceNote": "인천광역시교육청 홈페이지 발표",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "http://ice-care.co.kr",
+      "hint": null,
+      "summary": "인천 관내 학생 대상 소식지 OX 퀴즈입니다. 12월호를 읽고 퀴즈톡에 참여하면 20명에게 5천원 편의점 기프티콘을 추첨으로 보냅니다.",
+      "howTo": [
+        "나침반 웹진(ice-care.co.kr)에서 12월호를 읽습니다.",
+        "'퀴즈톡' OX 문제를 풀어 제출합니다."
+      ],
+      "tips": [
+        "참여 대상은 인천 관내 학생입니다.",
+        "마감은 2027년 1월 6일, 결과 발표는 1월 13일입니다."
+      ],
+      "caution": "인천 관내 학생만 참여 대상입니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "jeonnam-gentlenews-survey",
+      "title": "웹진 젠틀뉴스 만족도 조사·SNS 구독 이벤트",
+      "org": "전남인재평생교육진흥원",
+      "category": "coffee",
+      "prize": "커피 기프티콘",
+      "winnerCount": 20,
+      "drawType": "추첨",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-11",
+      "announceNote": "개별 안내",
+      "minutes": 3,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DhgwwmQob3U/",
+      "hint": null,
+      "summary": "웹진 젠틀뉴스 만족도 조사와 SNS 구독 이벤트입니다. 20명에게 커피 기프티콘을 추첨으로 보냅니다.",
+      "howTo": [
+        "공식 게시물의 설문 링크 또는 진흥원 누리집 웹진으로 들어갑니다.",
+        "만족도 조사에 답하고 SNS 구독을 완료합니다."
+      ],
+      "tips": [
+        "SNS 구독이 필수입니다.",
+        "마감은 2027년 1월 7일, 발표는 1월 11일 개별 안내입니다."
+      ],
+      "caution": "SNS 구독이 필수 조건입니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "kigam-newsletter-survey",
+      "title": "KIGAM e-소식지·SNS 채널 만족도 조사",
+      "org": "한국지질자원연구원",
+      "category": "giftcard",
+      "prize": "네이버페이 1만원",
+      "winnerCount": 30,
+      "drawType": "추첨",
+      "deadline": "2027-01-08T00:00:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "발표일 미표기",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://form.naver.com/response/FJ79E5yC8NY",
+      "hint": null,
+      "summary": "한국지질자원연구원의 e-소식지와 SNS 채널을 얼마나 자주 보고 만족하는지 묻는 설문입니다. 30명에게 네이버페이 1만원을 보냅니다.",
+      "howTo": [
+        "채널 이용 현황과 만족도 문항에 답합니다.",
+        "성명·연락처를 입력하고 제출합니다."
+      ],
+      "tips": [
+        "뉴스레터를 구독하지 않았어도 '미신청'으로 답해 참여할 수 있습니다.",
+        "응모 기간은 2027년 1월 8일 00:00까지입니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "gwangmyeong-citizen-dialogue-survey",
+      "title": "2027년 광명시 시민과의 대화 사전 설문조사",
+      "org": "광명시",
+      "category": "coffee",
+      "prize": "커피 쿠폰",
+      "winnerCount": 50,
+      "drawType": "추첨",
+      "deadline": "2027-01-08T18:00:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "페이지에 발표일 미표기",
+      "minutes": 5,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://blog.naver.com/gmcityhall/224520389057",
+      "hint": null,
+      "summary": "2027년 시민과의 대화를 앞두고 시장과 나누고 싶은 주제와 건의사항을 받는 사전 설문입니다. 참여자 중 50명에게 커피 쿠폰을 추첨으로 보냅니다.",
+      "howTo": [
+        "공식 블로그 글의 설문 링크(https://naver.me/G2YvZnj9)로 들어갑니다.",
+        "대화 주제·우선 과제·건의사항 등 문항에 답하고 추첨용 휴대전화번호를 입력합니다."
+      ],
+      "tips": [
+        "거주지 문항에 '그 외'가 있어 광명시 외 거주자도 참여할 수 있습니다.",
+        "마감은 2027년 1월 8일 18:00입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "soudal-multi-spray-quiz",
+      "title": "신제품 '멀티 스프레이' 출시 기념 퀴즈 이벤트",
+      "org": "수달코리아",
+      "category": "giftcard",
+      "prize": "스타벅스 모바일 상품권 5만원권·3만원권, 멀티 스프레이",
+      "winnerCount": 108,
+      "drawType": "추첨",
+      "deadline": "2027-01-08T23:30:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-15",
+      "announceNote": null,
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://form.naver.com/response/APdqZKtiNhC",
+      "hint": "정답 '멀티 스프레이'",
+      "summary": "신제품 이름 초성 퀴즈를 맞히고 사용 예정 장소를 한 줄로 적는 이벤트입니다. 스타벅스 상품권 8명과 멀티 스프레이 100명 등 총 108명에게 경품을 추첨으로 보냅니다.",
+      "howTo": [
+        "네이버폼에서 초성 퀴즈 정답을 입력합니다.",
+        "사용 예정 장소와 이름·휴대전화·이메일을 입력합니다."
+      ],
+      "tips": [
+        "초성은 'ㅁㅌ ㅅㅍㄹㅇ'입니다.",
+        "마감은 2027년 1월 8일 23:30, 발표는 1월 15일입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "hug-vision-survey",
+      "title": "HUG 대국민 비전·전략 인지도 설문조사",
+      "org": "주택도시보증공사(HUG)",
+      "category": "coffee",
+      "prize": "스타벅스 아메리카노 Tall 2잔 모바일 쿠폰",
+      "winnerCount": 50,
+      "drawType": "추첨",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "2027년 1월 중 HUG 인스타그램 공지·DM",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DhUxPJBvYf_/",
+      "hint": null,
+      "summary": "HUG의 비전·핵심가치 인지도와 전략 방향 우선순위를 묻는 설문입니다. 50명에게 스타벅스 아메리카노 Tall 2잔 쿠폰을 추첨으로 보냅니다.",
+      "howTo": [
+        "공식 게시물의 설문 링크로 들어가 14문항에 답합니다.",
+        "경품 수령용 인스타그램 아이디를 입력합니다."
+      ],
+      "tips": [
+        "수집하는 정보는 인스타그램 아이디 중심입니다.",
+        "마감은 2027년 1월 8일입니다."
+      ],
+      "caution": "당첨 안내를 받으려면 인스타그램 아이디 입력이 필요합니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
     },
     {
       "deadlineNote": null,
@@ -187,6 +665,154 @@
       ]
     },
     {
+      "id": "epost-logistics-budget-survey",
+      "title": "국민 눈높이 기준 예산 운용 적정성 설문조사",
+      "org": "우체국물류지원단",
+      "category": "giftcard",
+      "prize": "소정의 경품 추첨",
+      "winnerCount": null,
+      "drawType": "추첨",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "폼 안내 기준 약 2027-01-08 마감",
+      "announceDate": null,
+      "announceNote": "발표일 미표기",
+      "minutes": 5,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://form.naver.com/response/JYEFNB3PWv4",
+      "hint": null,
+      "summary": "우체국물류지원단의 인건비·복리후생비·기타경비 운용이 국민 눈높이에 맞는지 묻는 7단계·18문항 설문입니다. 참여자 중 소정의 경품을 추첨합니다.",
+      "howTo": [
+        "기본 정보와 알게 된 경로를 입력합니다.",
+        "5점 척도 18문항에 답합니다.",
+        "경품 추첨 응모에 체크하고 개인정보 수집·이용에 동의합니다."
+      ],
+      "tips": [
+        "문항이 많아 5분 이상 걸립니다.",
+        "한 번 제출하면 같은 기기에서 다시 참여할 수 없습니다."
+      ],
+      "caution": "마감일은 폼 기준 약 2027년 1월 8일로 안내돼 있습니다. 정확한 시각은 폼에서 확인하세요.",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "nongnok-newsletter-survey",
+      "title": "「녹녹, 자연을 두드리다」 사보 만족도 평가",
+      "org": "한국수목원정원관리원",
+      "category": "coffee",
+      "prize": "투썸 아메리카노",
+      "winnerCount": 20,
+      "drawType": "추첨",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-15",
+      "announceNote": "2027년 1월 15일 개별 연락",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+      "hint": null,
+      "summary": "한국수목원정원관리원 사보 「녹녹, 자연을 두드리다」를 읽고 만족도를 남기는 설문입니다. 20명에게 투썸 아메리카노를 보냅니다.",
+      "howTo": [
+        "사보를 읽은 느낌과 만족도 문항에 답합니다.",
+        "성명·연락처를 입력하고 제출합니다."
+      ],
+      "tips": [
+        "발표는 2027년 1월 15일 개별 연락으로 안내합니다.",
+        "응모 기간은 2027년 1월 8일까지입니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "michuhol-restaurant-finder",
+      "title": "미추홀구 맛집을 찾습니다",
+      "org": "인천광역시 미추홀구",
+      "category": "coffee",
+      "prize": "커피 모바일 상품권 5천원 상당",
+      "winnerCount": 50,
+      "drawType": "추첨",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-25",
+      "announceNote": "카카오톡 채널 게재",
+      "minutes": 3,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://pf.kakao.com/_CxbAXb/posts",
+      "hint": null,
+      "summary": "용현·학익·관교·문학동의 나만 아는 맛집을 소개하는 이벤트입니다. 50명에게 5천원 상당 커피 모바일 상품권을 추첨으로 보냅니다.",
+      "howTo": [
+        "미추홀구소식지 나이스미추 카카오톡 채널 화면을 캡처합니다.",
+        "공식 채널 글의 QR·링크 네이버폼에 맛집과 캡처를 제출합니다."
+      ],
+      "tips": [
+        "이번 편 대상 동네는 용현·학익·관교·문학동입니다.",
+        "마감은 2027년 1월 10일, 발표는 1월 25일 카카오톡 채널 게재입니다."
+      ],
+      "caution": "카카오톡 채널 친구 확인용 캡처 업로드가 필요합니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "programmers-ai-campus-event",
+      "title": "AI 캠퍼스 오픈 기념 이벤트 — 프로그래머스와 취업 역량(羊) 키우기",
+      "org": "프로그래머스(그렙)",
+      "category": "food",
+      "prize": "배달의민족 5만원 상품권·투썸플레이스 아메리카노, 포트폴리오 가이드 전원",
+      "winnerCount": 13,
+      "drawType": "추첨",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "페이지에 발표일 미표기",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DgtTTmLE3z0/",
+      "hint": null,
+      "summary": "AI 캠퍼스 오픈 기념 1분 설문 이벤트입니다. 참여자 전원에게 취업 포트폴리오 가이드를 주고, 배달의민족 5만원권 3명과 투썸 아메리카노 10명을 추첨합니다.",
+      "howTo": [
+        "공식 게시물 프로필의 이벤트 참여 링크로 들어갑니다.",
+        "설문폼을 제출합니다."
+      ],
+      "tips": [
+        "설문만 참여해도 포트폴리오 가이드를 받을 수 있습니다.",
+        "마감은 2027년 1월 10일입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "deadlineNote": null,
+      "announceDate": "2027-01-13",
+      "announceNote": "개별 연락",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "hint": null,
+      "caution": "중복 참여는 지양해 달라는 안내가 있습니다.",
+      "addedAt": "2027-01-01",
+      "id": "mmca-my-exhibition-awards-2026",
+      "title": "2026 나만의 전시 어워즈",
+      "org": "국립현대미술관",
+      "category": "giftcard",
+      "prize": "다이소 모바일 금액권 3,000원권",
+      "winnerCount": 100,
+      "drawType": "추첨",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "url": "https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503",
+      "summary": "국립현대미술관 전시 중 각 시상 부문에 어울리는 전시를 직접 골라 응모하는 투표형 이벤트입니다. 참여자 중 100명을 추첨해 다이소 모바일 금액권 3천 원권을 보냅니다.",
+      "howTo": [
+        "공식 페이지에서 '응모하기' 버튼을 누릅니다.",
+        "각 시상 부문에 어울리는 전시를 골라 답변을 제출합니다."
+      ],
+      "tips": [
+        "전시를 안 봤어도 제목·소개를 보고 골라 응모할 수 있습니다.",
+        "마감은 2027년 1월 10일, 발표는 1월 13일 개별 연락입니다."
+      ]
+    },
+    {
       "deadlineNote": null,
       "announceDate": "2027-01-25",
       "announceNote": null,
@@ -214,65 +840,6 @@
         "문제는 '2027년은 육십갑자 중 44번째인 OOO'입니다. 정(丁)은 불·붉은색, 미(未)는 양을 뜻합니다.",
         "응모 기간은 2027년 1월 10일까지, 발표는 1월 25일입니다."
       ]
-    },
-    {
-      "id": "incheon-transit-highlights-survey",
-      "title": "2026년 인천교통공사 Highlights Report 의견 조사",
-      "org": "인천교통공사",
-      "category": "coffee",
-      "prize": "스타벅스 모바일 교환권 1만원",
-      "winnerCount": 10,
-      "drawType": "추첨",
-      "deadline": "2027-01-03T23:30:00+09:00",
-      "deadlineNote": null,
-      "announceDate": null,
-      "announceNote": "페이지에 발표일 미표기",
-      "minutes": 3,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://form.naver.com/response/3MpgPjaaFIb",
-      "hint": null,
-      "summary": "인천교통공사가 올해 이룬 성과 중 기억에 남는 것 3가지와 앞으로 기대되는 사업을 골라 의견을 남기는 설문입니다. 10명에게 스타벅스 1만원 모바일 교환권을 추첨 지급합니다.",
-      "howTo": [
-        "전반적인 경영성과 평가와 우수한 성과 3개, 기대되는 사업 3개를 고릅니다.",
-        "두 개의 서술형 문항에 의견을 적습니다.",
-        "성명·연락처를 입력하고 개인정보 동의(수집·이용 및 제3자 제공)에 체크합니다."
-      ],
-      "tips": [
-        "서술형 문항은 구체적으로 적을수록 완성도가 높아집니다.",
-        "개인정보 수집·이용과 제3자 제공 동의 두 항목이 모두 필수입니다."
-      ],
-      "caution": "발표일은 폼에 따로 적혀 있지 않습니다. 2027년 1월 3일 23:30 마감.",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "seongbuk-sori-jan-quiz",
-      "title": "성북소리 1월호 독자퀴즈",
-      "org": "성북구",
-      "category": "giftcard",
-      "prize": "모바일 쿠폰 1매",
-      "winnerCount": 20,
-      "drawType": "추첨",
-      "deadline": "2027-01-11T00:00:00+09:00",
-      "deadlineNote": null,
-      "announceDate": null,
-      "announceNote": "2027년 2월호 성북소리에 발표",
-      "minutes": 1,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://form.naver.com/response/GH9ltBBWh5l",
-      "hint": "정답 ③ 50% — 청년 1인가구 '이웃천사 부동산' 중개보수 감경률",
-      "summary": "성북구 소식지 성북소리 1월호를 읽고 푸는 1문항 퀴즈입니다. 청년 1인가구 주거 지원 소식을 다루며, 20명에게 모바일 쿠폰 1매를 보냅니다.",
-      "howTo": [
-        "성북소리 1월호에서 문제의 답을 찾습니다.",
-        "정답과 성명·휴대전화번호를 입력하고 개인정보 수집·이용에 동의합니다."
-      ],
-      "tips": [
-        "정답은 ③ 50%. 청년 1인가구 '이웃천사 부동산'의 중개보수 감경률을 묻는 문제입니다.",
-        "응모 기간은 2027년 1월 11일 00:00까지, 당첨자는 2월호 성북소리에 발표됩니다."
-      ],
-      "caution": null,
-      "addedAt": "2026-12-31"
     },
     {
       "id": "kvic-jan-satisfaction-survey",
@@ -305,6 +872,124 @@
       "addedAt": "2026-12-31"
     },
     {
+      "id": "gangseo-gu-newsletter-quiz-dec",
+      "title": "2026년 12월 강서구보 QUIZ EVENT",
+      "org": "부산 강서구",
+      "category": "giftcard",
+      "prize": "모바일 상품권 2만원",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "접수는 매달 10일까지",
+      "announceDate": null,
+      "announceNote": "2027년 1월호 강서구보에 발표",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQIb6UnN71x2AaC_bdk8o-SW1N5t51p1eZ_8JB7hKQ-wY2rw/viewform",
+      "hint": "정답 '스마트'",
+      "summary": "부산 강서구보 12월호를 읽고 푸는 퀴즈입니다. 정답을 맞히면 10명에게 모바일 상품권 2만원을 보냅니다.",
+      "howTo": [
+        "12월호 강서구보에서 문제의 답을 찾습니다.",
+        "정답·성명·연락처를 입력하고 제출합니다."
+      ],
+      "tips": [
+        "정답은 '스마트'(스마트건설기술)입니다.",
+        "접수는 매달 10일까지, 당첨자는 다음 달 강서구보에 발표됩니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "daegu-bukgu-newsletter-jan-quiz",
+      "title": "행복나눔 2027년 1월호 퀴즈 '부키의 돋보기'",
+      "org": "대구광역시 북구",
+      "category": "giftcard",
+      "prize": "문화상품권 1만원",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-11T00:00:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "2027년 2월호 발표",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": true,
+      "url": "https://form.naver.com/response/CGHggrazAZM",
+      "hint": null,
+      "summary": "대구 북구 소식지 2027년 1월호 확대 사진을 보고 푸는 퀴즈입니다. 10명에게 문화상품권 1만원을 추첨으로 보냅니다.",
+      "howTo": [
+        "모바일 소식지 1월호에서 퀴즈 사진과 답을 확인합니다.",
+        "네이버폼에 정답과 만족도·의견, 성명·주소·연락처를 입력합니다."
+      ],
+      "tips": [
+        "마감은 2027년 1월 11일 00:00이라 1월 10일까지 제출하세요.",
+        "당첨자는 2027년 2월호에 발표됩니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "seongbuk-sori-jan-quiz",
+      "title": "성북소리 1월호 독자퀴즈",
+      "org": "성북구",
+      "category": "giftcard",
+      "prize": "모바일 쿠폰 1매",
+      "winnerCount": 20,
+      "drawType": "추첨",
+      "deadline": "2027-01-11T00:00:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "2027년 2월호 성북소리에 발표",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://form.naver.com/response/GH9ltBBWh5l",
+      "hint": "정답 ③ 50% — 청년 1인가구 '이웃천사 부동산' 중개보수 감경률",
+      "summary": "성북구 소식지 성북소리 1월호를 읽고 푸는 1문항 퀴즈입니다. 청년 1인가구 주거 지원 소식을 다루며, 20명에게 모바일 쿠폰 1매를 보냅니다.",
+      "howTo": [
+        "성북소리 1월호에서 문제의 답을 찾습니다.",
+        "정답과 성명·휴대전화번호를 입력하고 개인정보 수집·이용에 동의합니다."
+      ],
+      "tips": [
+        "정답은 ③ 50%. 청년 1인가구 '이웃천사 부동산'의 중개보수 감경률을 묻는 문제입니다.",
+        "응모 기간은 2027년 1월 11일 00:00까지, 당첨자는 2월호 성북소리에 발표됩니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "yongsan-news-jan-spot-difference",
+      "title": "용산구소식 2027년 1월호 다른 그림 찾기",
+      "org": "서울특별시 용산구",
+      "category": "giftcard",
+      "prize": "기프티콘",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "2027년 2월호 발표",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://yongsannews.com/",
+      "hint": null,
+      "summary": "용산구소식 2027년 1월호(vol.603) 독자 이벤트입니다. 동빙고어린이영어도서관 사진 두 장을 비교해 다른 곳 세 군데를 찾으면 정답자 중 10명에게 기프티콘을 추첨으로 보냅니다.",
+      "howTo": [
+        "용산구소식 웹진에서 1월호 다른 그림 찾기 이벤트로 들어갑니다.",
+        "2번 사진에서 다른 곳 세 군데를 누르고 이름·연락처를 입력합니다."
+      ],
+      "tips": [
+        "응모 칸이 안 보이면 두 번째 사진을 확인하세요.",
+        "마감은 2027년 1월 12일 23:59, 발표는 2월호 '용산구민 모여라'입니다."
+      ],
+      "caution": "기프티콘 종류·금액은 공식 안내에 표기돼 있지 않습니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
       "id": "dongnae-eolssu-quiz-366",
       "title": "동래고을 366호 얼쑤동래퀴즈",
       "org": "부산 동래구",
@@ -334,93 +1019,331 @@
       "addedAt": "2026-12-31"
     },
     {
-      "id": "daegu-weekly-quiz-385",
-      "title": "금주의 QUIZ 제385회 — 2027년 대구형 대중교통 요금 할인제 이름은?",
-      "org": "대구광역시",
+      "id": "kwasa-year-end-survey",
+      "title": "2026 연말 설문조사",
+      "org": "생활건강체육진흥회",
       "category": "giftcard",
-      "prize": "모바일 상품권 5천원",
-      "winnerCount": 10,
+      "prize": "모바일 상품권 2만원·5천원",
+      "winnerCount": 100,
       "drawType": "추첨",
-      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadline": "2027-01-20T23:59:00+09:00",
       "deadlineNote": null,
-      "announceDate": "2027-01-04",
-      "announceNote": "매주 월요일 발표 (1월 4일 예상)",
-      "minutes": 1,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
-      "hint": "정답 '패스' — D-패스",
-      "summary": "대구광역시가 매주 내는 금주의 QUIZ 제385회입니다. 2027년 대구형 대중교통 요금 할인제의 이름을 맞히면 10명에게 모바일 상품권 5천원을 보냅니다.",
-      "howTo": [
-        "대구시 뉴스룸에서 관련 기사를 찾아 정답을 확인합니다.",
-        "동의 후 성명·성별·연령대·휴대폰·거주지를 입력합니다."
-      ],
-      "tips": [
-        "정답은 '패스', 기사에서 'D-패스'로 확인됩니다.",
-        "추첨 결과는 다음 주 월요일(2027년 1월 4일)에 발표됩니다."
-      ],
-      "caution": null,
-      "addedAt": "2026-12-29"
-    },
-    {
-      "id": "epost-logistics-budget-survey",
-      "title": "국민 눈높이 기준 예산 운용 적정성 설문조사",
-      "org": "우체국물류지원단",
-      "category": "giftcard",
-      "prize": "소정의 경품 추첨",
-      "winnerCount": null,
-      "drawType": "추첨",
-      "deadline": "2027-01-08T23:59:00+09:00",
-      "deadlineNote": "폼 안내 기준 약 2027-01-08 마감",
       "announceDate": null,
-      "announceNote": "발표일 미표기",
+      "announceNote": "2027년 1월 21일 선정자 발표 안내가 있는 정리도 있어 공식 게시물을 확인하세요",
       "minutes": 5,
       "loginRequired": false,
       "addressRequired": false,
-      "url": "https://form.naver.com/response/JYEFNB3PWv4",
+      "url": "https://www.instagram.com/p/DhhvzB6mcD1/",
       "hint": null,
-      "summary": "우체국물류지원단의 인건비·복리후생비·기타경비 운용이 국민 눈높이에 맞는지 묻는 7단계·18문항 설문입니다. 참여자 중 소정의 경품을 추첨합니다.",
+      "summary": "2027년 프로그램 방향을 묻는 연말 설문입니다. 성실 응답자 90명에게 5천원, 우수 제안자 10명에게 2만원 모바일 상품권을 보냅니다.",
       "howTo": [
-        "기본 정보와 알게 된 경로를 입력합니다.",
-        "5점 척도 18문항에 답합니다.",
-        "경품 추첨 응모에 체크하고 개인정보 수집·이용에 동의합니다."
+        "공식 인스타그램 프로필 링크에서 설문을 고릅니다.",
+        "설문에 답하고 제출합니다."
       ],
       "tips": [
-        "문항이 많아 5분 이상 걸립니다.",
-        "한 번 제출하면 같은 기기에서 다시 참여할 수 없습니다."
+        "참여하지 않았던 사람도 의견을 남길 수 있습니다.",
+        "마감은 2027년 1월 20일입니다."
       ],
-      "caution": "마감일은 폼 기준 약 2027년 1월 8일로 안내돼 있습니다. 정확한 시각은 폼에서 확인하세요.",
-      "addedAt": "2026-12-29"
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
     },
     {
-      "id": "nise-data-system-naming",
-      "title": "「특수교육 실태조사 데이터 활용 시스템」 명칭 공모전",
-      "org": "국립특수교육원",
-      "category": "giftcard",
-      "prize": "최우수 20만원 · 우수 5만원 상품권",
-      "winnerCount": null,
-      "drawType": "공모",
-      "deadline": "2027-01-04T23:59:00+09:00",
+      "id": "crezone-trial-open-event",
+      "title": "크레존 시범 오픈 기념 이벤트",
+      "org": "한국창의재단(크레존)",
+      "category": "coffee",
+      "prize": "투썸플레이스 아메리카노 기프티콘",
+      "winnerCount": 120,
+      "drawType": "추첨",
+      "deadline": "2027-01-20T23:59:00+09:00",
       "deadlineNote": null,
-      "announceDate": "2027-01-11",
-      "announceNote": "2027년 1월 11일 발표",
+      "announceDate": "2027-01-26",
+      "announceNote": null,
       "minutes": 3,
       "loginRequired": false,
       "addressRequired": false,
-      "url": "https://sv.nise.go.kr/AAABcA",
+      "url": "https://www.instagram.com/p/DhepjYmBLYx/",
       "hint": null,
-      "summary": "특수교육 실태조사 데이터를 누구나 쉽게 활용할 수 있게 만드는 시스템의 새 이름을 짓는 공모전입니다. 최우수 20만원, 우수 5만원 상품권을 줍니다.",
+      "summary": "새로워진 크레존을 둘러보고 의견을 남기는 이벤트입니다. 매일 5명씩 총 120명에게 투썸플레이스 아메리카노 기프티콘을 추첨으로 보냅니다.",
       "howTo": [
-        "시스템의 취지와 활용 대상을 살펴봅니다.",
-        "이름과 그 이유를 3문항에 맞게 작성합니다.",
-        "성명·연락처를 입력하고 제출합니다."
+        "크레존 시범 오픈 페이지를 둘러봅니다.",
+        "의견 남기기 폼에 의견을 제출합니다."
       ],
       "tips": [
-        "10자 안팎의 쉬운 우리말 이름이 눈에 띕니다.",
-        "결과는 2027년 1월 11일에 발표됩니다."
+        "의견 제출만으로 자동 응모되며 1인 1회입니다.",
+        "마감은 2027년 1월 20일, 발표는 1월 26일입니다."
       ],
-      "caution": "중복·금지어 조건을 확인하고 개인정보 수집·이용에 동의해야 합니다.",
-      "addedAt": "2026-12-29"
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "kigam-thanks-2026-expect-2027",
+      "title": "고마웠어 2026, 기대해 2027!",
+      "org": "한국지질자원연구원(KIGAM)",
+      "category": "giftcard",
+      "prize": "네이버페이 모바일 기프티콘 1만원",
+      "winnerCount": 20,
+      "drawType": "추첨",
+      "deadline": "2027-01-22T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "페이지에 발표일 미표기",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/DhkQpx4zPPS/",
+      "hint": null,
+      "summary": "KIGAM의 2026년 연구 성과·활동에 대한 소감과 2027년에 바라는 점을 남기는 새해 이벤트입니다. 20명에게 네이버페이 1만원 기프티콘을 추첨으로 보냅니다.",
+      "howTo": [
+        "공식 게시물의 QR·링크 응모 폼으로 들어갑니다.",
+        "2026년 소감과 2027년 바람을 적어 제출합니다."
+      ],
+      "tips": [
+        "마감은 2027년 1월 22일입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "independence-hall-timeline-quiz",
+      "title": "웹진 2026 Vol.442 겨울호 「독립 타임라인을 맞혀라!」",
+      "org": "독립기념관",
+      "category": "coffee",
+      "prize": "커피 기프티콘",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-22T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-25",
+      "announceNote": "당첨자 선정 2027년 1월 25일",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.i815.or.kr/upload/kr/magazine/magazine/97/event.html",
+      "hint": "정답 ②-③-①",
+      "summary": "독립기념관 웹진 442호 겨울호에 실린 사건을 시간 순서대로 배열하는 퀴즈입니다. 10명에게 커피 기프티콘을 보냅니다.",
+      "howTo": [
+        "웹진 442호 기사를 읽고 사건의 순서를 확인합니다.",
+        "이벤트 페이지에서 정답을 고르고 연락처를 입력합니다."
+      ],
+      "tips": [
+        "정답은 ②-③-① 순서입니다.",
+        "당첨자는 2027년 1월 25일에 선정됩니다."
+      ],
+      "caution": "응모 기간은 2027년 1월 22일까지입니다.",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "ebsi-susi-survey",
+      "title": "2027학년도 수시 합격예측 & 모의지원 만족도 조사",
+      "org": "EBSi",
+      "category": "giftcard",
+      "prize": "네이버페이 포인트 3천원·올리브영 1만원권·배달의민족 3만원권",
+      "winnerCount": 37,
+      "drawType": "추첨",
+      "deadline": "2027-01-24T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-02-01",
+      "announceNote": "개별 문자",
+      "minutes": 5,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://u.ebsi.co.kr/ebsiapp/survey/questionnaireForm.do?webQustnrSeq=421",
+      "hint": null,
+      "summary": "EBSi 수시 합격예측·모의지원 서비스 이용 후기를 받는 만족도 조사입니다. 총 37명에게 네이버페이·올리브영·배달의민족 상품권을 보냅니다.",
+      "howTo": [
+        "EBSi 설문조사 페이지에 로그인합니다.",
+        "서비스 이용 후기를 작성해 제출합니다."
+      ],
+      "tips": [
+        "EBSi 회원 대상이며 ID당 1회 참여입니다.",
+        "마감은 2027년 1월 24일, 발표는 2월 1일 개별 문자입니다."
+      ],
+      "caution": "EBSi 회원 로그인이 필요합니다.",
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "incheon-council-166-memory",
+      "title": "「인천의정소식」 166호 독자 이벤트 — 2026년 가장 기억에 남은 순간",
+      "org": "인천광역시의회",
+      "category": "coffee",
+      "prize": "소정의 상품(기프티콘)",
+      "winnerCount": 8,
+      "drawType": "추첨",
+      "deadline": "2027-01-30T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "제167호(1·2월호) 발간 시 개별 안내",
+      "minutes": 5,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.icouncil.go.kr/quiz/quizEntryRegForm.do?quiz_seq=79",
+      "hint": null,
+      "summary": "2026년 가장 기억에 남은 순간의 사진과 사연을 보내는 독자 이벤트입니다. 선정된 사진·사연은 다음 호에 실리고 8명에게 소정의 상품을 보냅니다.",
+      "howTo": [
+        "기억에 남은 순간 사진 1장 이상을 준비합니다.",
+        "공식 응모 폼에 사진과 사연, 이름·연락처를 입력합니다."
+      ],
+      "tips": [
+        "채택된 사진·사연은 다음 호에 게재됩니다.",
+        "마감은 2027년 1월 30일, 발표는 제167호 발간 시 개별 안내입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "incheon-council-166-hidden-space",
+      "title": "「인천의정소식」 166호 독자 이벤트 — 의회 속 숨은 공간 찾기",
+      "org": "인천광역시의회",
+      "category": "coffee",
+      "prize": "소정의 상품(기프티콘)",
+      "winnerCount": 6,
+      "drawType": "추첨",
+      "deadline": "2027-01-30T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "제167호(1·2월호) 발간 시 개별 안내",
+      "minutes": 1,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+      "hint": "정답 '의회방송국·스튜디오' — 본관 지하 1층에서 의회 소식을 영상으로 담아 전하는 공간",
+      "summary": "사진 속 의회 공간의 이름과 역할을 맞히는 퀴즈입니다. 정답자 중 6명에게 소정의 상품을 추첨으로 보냅니다.",
+      "howTo": [
+        "「인천의정소식」 제166호를 읽고 사진 속 공간을 확인합니다.",
+        "공식 페이지에서 공간 이름과 역할을 적어 응모합니다."
+      ],
+      "tips": [
+        "단서는 본관 지하 1층, 의회 소식을 영상으로 전하는 공간입니다.",
+        "마감은 2027년 1월 30일, 발표는 제167호 발간 시 개별 안내입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "incheon-council-newsletter-166",
+      "title": "「인천의정소식」 166호 독자 설문조사",
+      "org": "인천광역시의회",
+      "category": "coffee",
+      "prize": "커피 기프티콘 추첨",
+      "winnerCount": null,
+      "drawType": "추첨",
+      "deadline": "2027-01-30T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "제167호(1·2월호) 발간 시 개별 연락",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100",
+      "hint": null,
+      "summary": "인천광역시의회 소식지 「인천의정소식」 166호를 읽고 의견을 남기는 9문항 설문입니다. 추첨으로 커피 기프티콘을 드립니다.",
+      "howTo": [
+        "소식지 만족도와 관심 분야 문항에 답합니다.",
+        "자유 의견을 적고 성명·연락처를 입력합니다."
+      ],
+      "tips": [
+        "응모 기간은 2027년 1월 30일까지입니다.",
+        "당첨자는 제167호(1·2월호) 발간 시 개별 연락으로 안내합니다."
+      ],
+      "caution": null,
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "gangdong-kyunghee-foryou-quiz",
+      "title": "〈FOR YOU+〉 겨울호 퀴즈 이벤트",
+      "org": "강동경희대학교병원",
+      "category": "coffee",
+      "prize": "커피 기프티콘",
+      "winnerCount": 10,
+      "drawType": "추첨",
+      "deadline": "2027-01-31T23:30:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-02-08",
+      "announceNote": null,
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": true,
+      "url": "https://www.instagram.com/p/Dgrhv86nWC6/",
+      "hint": "정답 심근경색 / 관상동맥우회술 / 부정맥",
+      "summary": "병원보 〈FOR YOU+〉 겨울호를 읽고 빈칸 3문제를 푸는 퀴즈입니다. 10명에게 커피 기프티콘을 추첨으로 보냅니다.",
+      "howTo": [
+        "공식 게시물 QR·링크의 이벤트 페이지로 들어갑니다.",
+        "빈칸 정답 3개와 이름·연락처·주소를 입력합니다."
+      ],
+      "tips": [
+        "관상동맥질환 특집을 먼저 읽어보세요.",
+        "마감은 2027년 1월 31일 23:30, 발표는 2월 8일 안내가 있습니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "gangdong-kyunghee-foryou-review",
+      "title": "〈FOR YOU+〉 겨울호 독자 후기 이벤트",
+      "org": "강동경희대학교병원",
+      "category": "giftcard",
+      "prize": "교보문고 기프트카드 2만원권",
+      "winnerCount": 3,
+      "drawType": "추첨",
+      "deadline": "2027-01-31T23:30:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "페이지에 발표일 미표기",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.instagram.com/p/Dgrhv86nWC6/",
+      "hint": null,
+      "summary": "병원보 〈FOR YOU+〉 겨울호를 읽고 후기를 남기는 독자 이벤트입니다. 3명에게 교보문고 기프트카드 2만원권을 보냅니다.",
+      "howTo": [
+        "공식 게시물 QR·링크의 이벤트 페이지로 들어갑니다.",
+        "겨울호 독자 후기와 응모 정보를 입력합니다."
+      ],
+      "tips": [
+        "퀴즈 이벤트와 함께 참여할 수 있습니다.",
+        "마감은 2027년 1월 31일 23:30입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "kbch-biosafety-quiz-vol27-6",
+      "title": "《바이오세이프티》 27권 6호 바이오 퀴즈 이벤트",
+      "org": "한국바이오안전성정보센터",
+      "category": "coffee",
+      "prize": "스타벅스 아메리카노 Tall 교환권",
+      "winnerCount": 30,
+      "drawType": "추첨",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-02-08",
+      "announceNote": "웹진 28권 1호 발표",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "http://kbchwebzine.or.kr/219",
+      "hint": null,
+      "summary": "웹진 《바이오세이프티》 27권 6호 기사 속 바이오 퀴즈 정답을 제출하는 이벤트입니다. 30명에게 아메리카노 Tall 교환권을 추첨으로 보냅니다.",
+      "howTo": [
+        "바이오세이프티 웹진 27권 6호를 읽고 기사에서 정답을 찾습니다.",
+        "웹진 안내의 네이버폼에 정답을 제출합니다."
+      ],
+      "tips": [
+        "정답은 27권 6호 기사 본문에 있습니다.",
+        "마감은 2027년 1월 31일, 발표는 2월 8일 웹진 28권 1호입니다."
+      ],
+      "caution": null,
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "media-trend-quiz-77",
@@ -482,62 +1405,34 @@
       "addedAt": "2026-12-30"
     },
     {
-      "id": "independence-hall-timeline-quiz",
-      "title": "웹진 2026 Vol.442 겨울호 「독립 타임라인을 맞혀라!」",
-      "org": "독립기념관",
+      "id": "gwangju-eco-webzine82-quiz",
+      "title": "함께 green 광주 82호 구독자 퀴즈",
+      "org": "광주환경공단",
       "category": "coffee",
-      "prize": "커피 기프티콘",
-      "winnerCount": 10,
+      "prize": "아메리카노 기프티콘",
+      "winnerCount": 30,
       "drawType": "추첨",
-      "deadline": "2027-01-22T23:59:00+09:00",
+      "deadline": "2027-02-26T23:59:00+09:00",
       "deadlineNote": null,
-      "announceDate": "2027-01-25",
-      "announceNote": "당첨자 선정 2027년 1월 25일",
+      "announceDate": null,
+      "announceNote": "2027년 3월 중 개별 문자",
       "minutes": 1,
       "loginRequired": false,
       "addressRequired": false,
-      "url": "https://www.i815.or.kr/upload/kr/magazine/magazine/97/event.html",
-      "hint": "정답 ②-③-①",
-      "summary": "독립기념관 웹진 442호 겨울호에 실린 사건을 시간 순서대로 배열하는 퀴즈입니다. 10명에게 커피 기프티콘을 보냅니다.",
+      "url": "https://webzine.eco-g.or.kr/index.do?command=view&contentId=52a0edbf7b0d31458afc521585810ba2042591da45d9171f48db002c73f11c41&wr_id=8592",
+      "hint": "정답 ③ 양파껍질 — 일반쓰레기로 배출",
+      "summary": "웹진 82호 겨울호를 읽고 김장철 채소 부산물 분리배출 퀴즈를 푸는 이벤트입니다. 정답자 중 30명에게 아메리카노 기프티콘을 추첨으로 보냅니다.",
       "howTo": [
-        "웹진 442호 기사를 읽고 사건의 순서를 확인합니다.",
-        "이벤트 페이지에서 정답을 고르고 연락처를 입력합니다."
+        "웹진 퀴즈 게시글에서 비밀댓글을 체크합니다.",
+        "정답과 성명·휴대전화번호를 적고 개인정보 수집에 동의합니다."
       ],
       "tips": [
-        "정답은 ②-③-① 순서입니다.",
-        "당첨자는 2027년 1월 25일에 선정됩니다."
-      ],
-      "caution": "응모 기간은 2027년 1월 22일까지입니다.",
-      "addedAt": "2026-12-28"
-    },
-    {
-      "id": "incheon-council-newsletter-166",
-      "title": "「인천의정소식」 166호 독자 설문조사",
-      "org": "인천광역시의회",
-      "category": "coffee",
-      "prize": "커피 기프티콘 추첨",
-      "winnerCount": null,
-      "drawType": "추첨",
-      "deadline": "2027-01-30T23:59:00+09:00",
-      "deadlineNote": null,
-      "announceDate": null,
-      "announceNote": "제167호(1·2월호) 발간 시 개별 연락",
-      "minutes": 3,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100",
-      "hint": null,
-      "summary": "인천광역시의회 소식지 「인천의정소식」 166호를 읽고 의견을 남기는 9문항 설문입니다. 추첨으로 커피 기프티콘을 드립니다.",
-      "howTo": [
-        "소식지 만족도와 관심 분야 문항에 답합니다.",
-        "자유 의견을 적고 성명·연락처를 입력합니다."
-      ],
-      "tips": [
-        "응모 기간은 2027년 1월 30일까지입니다.",
-        "당첨자는 제167호(1·2월호) 발간 시 개별 연락으로 안내합니다."
+        "양파·마늘 껍질은 음식물쓰레기가 아닌 일반쓰레기입니다.",
+        "마감은 2027년 2월 26일, 발표는 3월 중 개별 문자입니다."
       ],
       "caution": null,
-      "addedAt": "2026-12-28"
+      "addedAt": "2027-01-01",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "bio-jigi-winter-emoji-quiz",
@@ -567,152 +1462,6 @@
       ],
       "caution": null,
       "addedAt": "2026-12-27"
-    },
-    {
-      "id": "klid-initial-quiz",
-      "title": "한국지역정보개발원 초성퀴즈 이벤트",
-      "org": "한국지역정보개발원",
-      "category": "food",
-      "prize": "도미노피자 기프트콘",
-      "winnerCount": 6,
-      "drawType": "추첨",
-      "deadline": "2027-01-03T23:59:00+09:00",
-      "deadlineNote": null,
-      "announceDate": null,
-      "announceNote": "발표일 미표기",
-      "minutes": 1,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
-      "hint": "정답 '에이전틱 워크플로'",
-      "summary": "한국지역정보개발원이 공개한 초성 퀴즈입니다. 초성을 풀어 키워드를 적으면 6명에게 도미노피자 기프트콘을 보냅니다.",
-      "howTo": [
-        "초성과 힌트를 보고 키워드를 맞힙니다.",
-        "정답과 연락처를 입력해 제출합니다."
-      ],
-      "tips": [
-        "정답은 '에이전틱 워크플로'입니다.",
-        "당첨자는 6명이라 정답을 정확히 확인하는 것이 중요합니다."
-      ],
-      "caution": null,
-      "addedAt": "2026-12-26"
-    },
-    {
-      "id": "kigam-newsletter-survey",
-      "title": "KIGAM e-소식지·SNS 채널 만족도 조사",
-      "org": "한국지질자원연구원",
-      "category": "giftcard",
-      "prize": "네이버페이 1만원",
-      "winnerCount": 30,
-      "drawType": "추첨",
-      "deadline": "2027-01-08T00:00:00+09:00",
-      "deadlineNote": null,
-      "announceDate": null,
-      "announceNote": "발표일 미표기",
-      "minutes": 3,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://form.naver.com/response/FJ79E5yC8NY",
-      "hint": null,
-      "summary": "한국지질자원연구원의 e-소식지와 SNS 채널을 얼마나 자주 보고 만족하는지 묻는 설문입니다. 30명에게 네이버페이 1만원을 보냅니다.",
-      "howTo": [
-        "채널 이용 현황과 만족도 문항에 답합니다.",
-        "성명·연락처를 입력하고 제출합니다."
-      ],
-      "tips": [
-        "뉴스레터를 구독하지 않았어도 '미신청'으로 답해 참여할 수 있습니다.",
-        "응모 기간은 2027년 1월 8일 00:00까지입니다."
-      ],
-      "caution": null,
-      "addedAt": "2026-12-26"
-    },
-    {
-      "id": "gangseo-gu-newsletter-quiz-dec",
-      "title": "2026년 12월 강서구보 QUIZ EVENT",
-      "org": "부산 강서구",
-      "category": "giftcard",
-      "prize": "모바일 상품권 2만원",
-      "winnerCount": 10,
-      "drawType": "추첨",
-      "deadline": "2027-01-10T23:59:00+09:00",
-      "deadlineNote": "접수는 매달 10일까지",
-      "announceDate": null,
-      "announceNote": "2027년 1월호 강서구보에 발표",
-      "minutes": 1,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQIb6UnN71x2AaC_bdk8o-SW1N5t51p1eZ_8JB7hKQ-wY2rw/viewform",
-      "hint": "정답 '스마트'",
-      "summary": "부산 강서구보 12월호를 읽고 푸는 퀴즈입니다. 정답을 맞히면 10명에게 모바일 상품권 2만원을 보냅니다.",
-      "howTo": [
-        "12월호 강서구보에서 문제의 답을 찾습니다.",
-        "정답·성명·연락처를 입력하고 제출합니다."
-      ],
-      "tips": [
-        "정답은 '스마트'(스마트건설기술)입니다.",
-        "접수는 매달 10일까지, 당첨자는 다음 달 강서구보에 발표됩니다."
-      ],
-      "caution": null,
-      "addedAt": "2026-12-30"
-    },
-    {
-      "id": "youth-gambling-prevention-quiz",
-      "title": "청소년 도박 예방 웹드라마 시청자 퀴즈 이벤트",
-      "org": "강원특별자치도교육청 · 강원경찰청",
-      "category": "giftcard",
-      "prize": "네이버페이 1만원권",
-      "winnerCount": 100,
-      "drawType": "추첨",
-      "deadline": "2027-01-03T23:59:00+09:00",
-      "deadlineNote": null,
-      "announceDate": "2027-01-05",
-      "announceNote": "별도 발표 없이 개별 발송 (안내문 1월 5일 · 제출 문구 12월 31일)",
-      "minutes": 3,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
-      "hint": "정답 300만 원 · 꽁머니 · 돈 걸고 승패 나누기 · 보호자·전문기관에 도움 요청 · 1336",
-      "summary": "청소년 도박 예방 웹드라마를 본 뒤 푸는 5문항 퀴즈입니다. 거주지가 강원 지역이 아니어도 참여할 수 있고, 100명에게 네이버페이 1만원권을 보냅니다.",
-      "howTo": [
-        "웹드라마를 보고 5문항 정답을 고릅니다.",
-        "연령·거주지·시청 경로를 선택합니다.",
-        "성명·휴대전화번호를 입력하고 제출합니다."
-      ],
-      "tips": [
-        "정답은 '300만 원', '꽁머니', '돈 걸고 승패 나누기', '보호자·전문기관에 도움 요청', '1336'입니다.",
-        "당첨자 발표 없이 2027년 1월 5일경 개별 문자로 발송됩니다."
-      ],
-      "caution": "폼 안내문과 제출 완료 문구의 발송일이 달라 12월 31일~1월 5일 사이에 문자를 확인하세요.",
-      "addedAt": "2026-12-30"
-    },
-    {
-      "id": "nongnok-newsletter-survey",
-      "title": "「녹녹, 자연을 두드리다」 사보 만족도 평가",
-      "org": "한국수목원정원관리원",
-      "category": "coffee",
-      "prize": "투썸 아메리카노",
-      "winnerCount": 20,
-      "drawType": "추첨",
-      "deadline": "2027-01-08T23:59:00+09:00",
-      "deadlineNote": null,
-      "announceDate": "2027-01-15",
-      "announceNote": "2027년 1월 15일 개별 연락",
-      "minutes": 3,
-      "loginRequired": false,
-      "addressRequired": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
-      "hint": null,
-      "summary": "한국수목원정원관리원 사보 「녹녹, 자연을 두드리다」를 읽고 만족도를 남기는 설문입니다. 20명에게 투썸 아메리카노를 보냅니다.",
-      "howTo": [
-        "사보를 읽은 느낌과 만족도 문항에 답합니다.",
-        "성명·연락처를 입력하고 제출합니다."
-      ],
-      "tips": [
-        "발표는 2027년 1월 15일 개별 연락으로 안내합니다.",
-        "응모 기간은 2027년 1월 8일까지입니다."
-      ],
-      "caution": null,
-      "addedAt": "2026-12-24"
     }
   ]
 }
