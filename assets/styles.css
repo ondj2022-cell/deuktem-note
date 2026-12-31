@@ -633,3 +633,7 @@ html[data-theme="dark"] .st-btn.is-on.st-waiting { color: var(--amber); }
   .site-header, .site-footer, .toolbar, .ad-slot, .modal-backdrop, .toast, .card-actions, .st-group { display: none !important; }
   body { background: #fff; }
 }
+
+/* 자매 사이트 링크 (2026-12-31 추가) */
+.main-nav a.sister-link{border:1px solid var(--line);white-space:nowrap}
+@media (max-width:899px){.main-nav.is-open a.sister-link{border:none}}
