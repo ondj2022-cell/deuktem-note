@@ -217,6 +217,50 @@
       </div>
     </section>
 
+
+    <!-- ================= AI한테 맡기기 ================= -->
+    <section class="container ai-section" id="aiDelegate" aria-labelledby="aiDelegateTitle">
+      <div class="ai-card">
+        <div class="ai-copy">
+          <p class="ai-eyebrow">🤖 AI 에이전트 활용법</p>
+          <h2 id="aiDelegateTitle">매일 응모, AI한테 맡기세요</h2>
+          <p class="ai-desc">아래 프롬프트를 복사해 Muse·피클 같은 AI 에이전트에 붙여넣으면, 매일 득템노트 이벤트를 확인해 <b>무료·공식·로그인 없이 1분 컷</b>인 것만 골라 응모를 도와줘요. 응모 전 목록 확인, 중복 응모 방지, 당첨 발표일 챙기기까지 한 번에 맡길 수 있어요.</p>
+          <ol class="ai-steps">
+            <li><b>1</b> 프롬프트 복사하기</li>
+            <li><b>2</b> 내 AI 에이전트에 붙여넣기</li>
+            <li><b>3</b> 매일 목록 확인하고 응모 맡기기</li>
+          </ol>
+          <div class="ai-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="copyAiPromptBtn" data-action="copy-ai-prompt">📋 AI 맡기기 프롬프트 복사</button>
+            <span class="ai-copy-feedback" id="aiCopyFeedback" aria-live="polite"></span>
+          </div>
+          <p class="ai-note">개인정보는 AI가 임의로 만들지 않고 본인이 직접 입력하도록 프롬프트에 적어뒀어요. 응모 전 목록을 먼저 보여주는 안전 확인 단계도 포함돼 있어요.</p>
+        </div>
+        <details class="ai-preview">
+          <summary>프롬프트 미리보기</summary>
+          <pre id="aiPromptText">[득템노트 매일 응모 맡기기]
+
+매일 한 번, https://ondj2022-cell.github.io/deuktem-note/ 를 확인해서 오늘 응모할 수 있는 무료 이벤트를 골라 응모까지 도와줘.
+
+고르는 기준
+- 공공기관·지자체·기업의 공식 이벤트만 골라줘.
+- 무료이고, 로그인·회원가입 없이 1분 안에 끝나는 것만 골라줘.
+- 유료 결제, 구독 가입, 앱 설치가 꼭 필요한 것은 제외해줘.
+- 주민등록번호처럼 과도한 개인정보를 요구하면 응모하지 말고 나에게 알려줘.
+
+진행 방식
+1. 마감 임박한 것부터 우선순위를 매겨, 오늘 응모할 목록을 먼저 보여줘.
+2. 내가 확인하면 그때 응모를 진행해줘. 내가 "바로 응모해"라고 하면 확인 없이 진행해도 돼.
+3. 이름·전화번호·주소 같은 개인정보는 네가 임의로 만들지 말고, 필요한 칸이 나오면 내가 직접 입력하게 해줘.
+4. 응모를 마친 이벤트는 날짜와 함께 기록해서 같은 이벤트에 중복 응모하지 않게 해줘.
+5. 당첨 발표일이 있는 이벤트는 발표일을 기록해두고, 발표일이 되면 확인하라고 알려줘.
+6. 하루에 한 번만 확인하고, 새로 추가된 이벤트와 오늘 마감되는 이벤트를 먼저 챙겨줘.
+
+마지막으로 오늘 응모한 목록과 건너뛴 이유를 짧게 정리해서 보고해줘.</pre>
+        </details>
+      </div>
+    </section>
+
     <!-- ================= 오늘 줍기 좋은 3개 ================= -->
     <section class="container picks-section" aria-labelledby="picksTitle">
       <div class="section-head">
@@ -371,6 +415,11 @@
             <details>
               <summary>득템노트의 이벤트 정보는 실시간인가요?</summary>
               <div class="faq-a">매일 저녁 자동 업데이트로 각 기관의 공식 이벤트 페이지와 응모 폼을 확인해 정리한 자료입니다. 마감 시각·경품·발표일은 기관 사정에 따라 바뀔 수 있으므로 응모 전 공식 페이지에서 한 번 더 확인하세요.</div>
+            </details>
+
+            <details>
+              <summary>AI한테 매일 응모를 맡길 수 있나요?</summary>
+              <div class="faq-a">네. 페이지 위쪽 '매일 응모, AI한테 맡기세요' 섹션에서 프롬프트를 복사해 Muse·피클 같은 AI 에이전트에 붙여넣으면, 매일 득템노트를 확인해 무료·공식·로그인 없이 1분 안에 끝나는 이벤트만 골라 응모를 도와주도록 지시할 수 있어요. 응모 전 목록 확인과 중복 응모 방지, 당첨 발표일 기록도 프롬프트에 포함돼 있습니다. 개인정보 입력은 본인이 직접 하세요.</div>
             </details>
             <details>
               <summary>응모 상태(응모 완료·당첨 확인 대기·관심)는 어디에 저장되나요?</summary>
