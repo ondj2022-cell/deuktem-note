@@ -80,7 +80,8 @@ window.DEUKTEM_CONFIG = {
   GA4_MEASUREMENT_ID: "",
 
   /* ── 운영 · 저장소 설정 ───────────────────────────────────────────── */
-  CONTACT_EMAIL: "ondj2022@gmail.com",
+  // 전용 문의 이메일 개설 후 입력 (비워 두면 문의 이메일을 노출하지 않습니다)
+  CONTACT_EMAIL: "",
   DATA_PATH: "data/events.json",
   // 내 응모 상태 저장 키 (localStorage)
   APPLICATIONS_STORAGE_KEY: "deuktemNote.applications.v1",
