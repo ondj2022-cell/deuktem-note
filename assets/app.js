@@ -35,6 +35,7 @@
     time: 'all',
     onlyNoLogin: false,
     hideEnded: false,
+    onlyNewToday: false,
     sort: 'deadline',        // deadline | winners | fast | latest
     applications: {},
     modalId: null,
@@ -76,6 +77,24 @@
   function isEnded(ev) {
     var d = parseDate(ev.deadline);
     return !d || d.getTime() < Date.now();
+  }
+  function kstDateKey(d) {
+    try {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+    } catch (e) {
+      var k = new Date(d.getTime() + 9 * 3600000);
+      return k.getUTCFullYear() + '-' + pad(k.getUTCMonth() + 1) + '-' + pad(k.getUTCDate());
+    }
+  }
+  function isAddedToday(ev) {
+    if (!ev.addedAt) return false;
+    var d = parseDate(ev.addedAt);
+    if (!d) return false;
+    // 날짜만 있는 값(YYYY-MM-DD)은 그 날짜 자체를 KST 날짜로 본다
+    if (/^\d{4}-\d{2}-\d{2}$/.test(String(ev.addedAt).trim())) {
+      return String(ev.addedAt).trim() === kstDateKey(new Date());
+    }
+    return kstDateKey(d) === kstDateKey(new Date());
   }
   function isTodayDeadline(ev) {
     var d = parseDate(ev.deadline);
@@ -139,6 +158,7 @@
   /* ---------- 배지 ---------- */
   function badgesFor(ev) {
     var out = [];
+    if (isAddedToday(ev)) out.push({ text: 'NEW 오늘 추가', cls: 'b-new' });
     if (ev.drawType === '전원증정') out.push({ text: '전원증정', cls: 'b-green' });
     else if (typeof ev.winnerCount === 'number' && ev.winnerCount >= 300) out.push({ text: '고확률 300명+', cls: 'b-green' });
     else if (typeof ev.winnerCount === 'number' && ev.winnerCount >= 100) out.push({ text: '확률 UP 100명+', cls: 'b-mint' });
@@ -220,6 +240,7 @@
       if (!matchesTime(ev, state.time)) return false;
       if (state.onlyNoLogin && ev.loginRequired) return false;
       if (state.hideEnded && isEnded(ev)) return false;
+      if (state.onlyNewToday && !isAddedToday(ev)) return false;
       if (!matchesQuery(ev, state.q)) return false;
       return true;
     });
@@ -255,7 +276,7 @@
     return arr;
   }
   function hasActiveFilters() {
-    return state.q !== '' || state.category !== 'all' || state.time !== 'all' || state.onlyNoLogin || state.hideEnded;
+    return state.q !== '' || state.category !== 'all' || state.time !== 'all' || state.onlyNoLogin || state.hideEnded || state.onlyNewToday;
   }
 
   /* ---------- 광고 슬롯 ---------- */
@@ -682,12 +703,14 @@
     var active = state.events.filter(function (e) { return !isEnded(e); });
     var today = active.filter(isTodayDeadline);
     var quick = active.filter(function (e) { return e.minutes <= 1; });
+    var newToday = state.events.filter(isAddedToday);
     var c = countByStatus();
     var map = {
       heroStatActive: active.length,
       heroStatToday: today.length,
       heroStatQuick: quick.length,
-      heroStatMine: c.total
+      heroStatMine: c.total,
+      heroStatNew: newToday.length
     };
     Object.keys(map).forEach(function (id) {
       var el = document.getElementById(id);
@@ -706,6 +729,8 @@
     if (stamp) stamp.textContent = String(today.length);
     var stampLabel = $('#heroStampLabel');
     if (stampLabel) stampLabel.textContent = today.length ? '오늘 마감 이벤트' : '오늘 마감 없음';
+    var newLabel = $('#onlyNewTodayLabel');
+    if (newLabel) newLabel.textContent = '오늘 새로 추가된 것만 보기 (' + newToday.length + '건)';
     var badgeMine = $('#navMineCount');
     if (badgeMine) {
       badgeMine.textContent = c.total ? String(c.total) : '';
@@ -869,6 +894,13 @@
         renderList();
       });
     }
+    var newTodayToggle = $('#onlyNewToday');
+    if (newTodayToggle) {
+      newTodayToggle.addEventListener('change', function () {
+        state.onlyNewToday = newTodayToggle.checked;
+        renderList();
+      });
+    }
 
     // 뷰 탭 (클릭 + 키보드 좌우)
     var tablist = $('#viewTabs');
@@ -907,11 +939,12 @@
   }
 
   function resetFilters() {
-    state.q = ''; state.category = 'all'; state.time = 'all'; state.onlyNoLogin = false; state.hideEnded = false;
+    state.q = ''; state.category = 'all'; state.time = 'all'; state.onlyNoLogin = false; state.hideEnded = false; state.onlyNewToday = false;
     var search = $('#searchInput'); if (search) search.value = '';
     var clear = $('#searchClear'); if (clear) clear.hidden = true;
     var hideEnded = $('#hideEnded'); if (hideEnded) hideEnded.checked = false;
     var noLogin = $('#onlyNoLogin'); if (noLogin) noLogin.checked = false;
+    var newTodayToggle = $('#onlyNewToday'); if (newTodayToggle) newTodayToggle.checked = false;
     safeSet(HIDE_KEY, false);
     renderList();
   }
