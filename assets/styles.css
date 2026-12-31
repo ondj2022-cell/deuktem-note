@@ -649,3 +649,9 @@ html{scroll-padding-top:calc(var(--header-h) + var(--tabs-h) + 12px)}
 @media (max-width:820px){.main-nav,.main-nav.is-open{top:calc(var(--header-h) + var(--tabs-h) + 6px)}}
 :root{--tab-active-bg:#c2400f;--tab-active-ink:#ffffff}
 html[data-theme="dark"]{--tab-active-bg:#ff8154;--tab-active-ink:#23120a}
+
+/* 오늘 새로 추가 (NEW) */
+.stats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.stat-new { border-color: var(--brand-strong); }
+.badge.b-new { background: var(--brand-strong); color: var(--brand-ink); }
+@media (max-width: 720px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
