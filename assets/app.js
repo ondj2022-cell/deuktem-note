@@ -279,23 +279,28 @@
     return state.q !== '' || state.category !== 'all' || state.time !== 'all' || state.onlyNoLogin || state.hideEnded || state.onlyNewToday;
   }
 
-  /* ---------- 광고 슬롯 ---------- */
+  /* ---------- 광고 슬롯 (미설정 시 박스 자체를 렌더링하지 않음) ---------- */
+  function adConfigured(key) {
+    var slot = CFG.ADSENSE_SLOTS && CFG.ADSENSE_SLOTS[key];
+    return !!(CFG.ADSENSE_CLIENT_ID && slot);
+  }
   function mountAdSlot(el) {
     if (!el) return;
     var key = el.getAttribute('data-ad-slot');
     var slot = CFG.ADSENSE_SLOTS && CFG.ADSENSE_SLOTS[key];
-    if (CFG.ADSENSE_CLIENT_ID && slot) {
+    if (adConfigured(key)) {
       DN.ensureAdsense();
+      el.hidden = false;
       el.classList.add('is-live');
       el.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="' + esc(CFG.ADSENSE_CLIENT_ID) +
         '" data-ad-slot="' + esc(slot) + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) { /* noop */ }
     } else {
-      el.classList.add('is-placeholder');
-      if (!el.textContent.trim()) el.innerHTML = '<span>광고 영역</span>';
+      el.remove();
     }
   }
   function adSlotHtml(key) {
+    if (!adConfigured(key)) return '';
     return '<div class="ad-slot" data-ad-slot="' + key + '" aria-label="광고"></div>';
   }
 
@@ -332,7 +337,7 @@
     return '<section class="aff-box" aria-label="광고 · 추천 상품">' +
       '<div class="aff-head"><h4>응모 준비하며 함께 보기</h4><span class="ad-tag">광고</span></div>' +
       '<div class="aff-grid">' + cards + '</div>' +
-      '<p class="aff-disclosure">' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
+      '<p class="aff-disclosure partners-disclosure">' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
       '</section>';
   }
 
@@ -409,7 +414,8 @@
     list.forEach(function (ev, i) {
       html += cardHtml(ev);
       if ((i + 1) % BANNER_AD_EVERY === 0 && (i + 1) < list.length) {
-        html += '<div class="grid-ad-wrap">' + adSlotHtml('INFEED') + '</div>';
+        var infeedAd = adSlotHtml('INFEED');
+        if (infeedAd) html += '<div class="grid-ad-wrap">' + infeedAd + '</div>';
       }
     });
     grid.innerHTML = html;
@@ -1022,7 +1028,7 @@
       })
       .catch(function (err) {
         var grid = $('#cardGrid');
-        if (grid) grid.innerHTML = '<div class="empty-state"><div class="empty-emoji" aria-hidden="true">😵</div><h3>이벤트를 불러오지 못했어요</h3><p>잠시 후 새로고침하거나, 데이터 파일 경로(config.js의 DATA_PATH)를 확인해 주세요.</p></div>';
+        if (grid) grid.innerHTML = '<div class="empty-state"><div class="empty-emoji" aria-hidden="true">😵</div><h3>이벤트를 불러오지 못했어요</h3><p>잠시 후 새로고침해 주세요.</p></div>';
         var rc = $('#resultsCount'); if (rc) rc.textContent = '이벤트를 불러오지 못했습니다';
         var picks = $('#topPicks'); if (picks) picks.innerHTML = '';
         console.error('[득템노트] data load failed', err);
