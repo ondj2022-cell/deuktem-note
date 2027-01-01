@@ -34,7 +34,7 @@
     category: 'all',
     time: 'all',
     onlyNoLogin: false,
-    hideEnded: false,
+    hideEnded: true,
     onlyNewToday: false,
     sort: 'deadline',        // deadline | winners | fast | latest
     applications: {},
@@ -276,7 +276,7 @@
     return arr;
   }
   function hasActiveFilters() {
-    return state.q !== '' || state.category !== 'all' || state.time !== 'all' || state.onlyNoLogin || state.hideEnded || state.onlyNewToday;
+    return state.q !== '' || state.category !== 'all' || state.time !== 'all' || state.onlyNoLogin || !state.hideEnded || state.onlyNewToday;
   }
 
   /* ---------- 광고 슬롯 (미설정 시 박스 자체를 렌더링하지 않음) ---------- */
@@ -912,7 +912,7 @@
     // 마감 숨기기 · 로그인 불필요 필터
     var hideEnded = $('#hideEnded');
     if (hideEnded) {
-      state.hideEnded = safeGet(HIDE_KEY, false) === true;
+      state.hideEnded = safeGet(HIDE_KEY, true) !== false;
       hideEnded.checked = state.hideEnded;
       hideEnded.addEventListener('change', function () {
         state.hideEnded = hideEnded.checked;
@@ -972,13 +972,13 @@
   }
 
   function resetFilters() {
-    state.q = ''; state.category = 'all'; state.time = 'all'; state.onlyNoLogin = false; state.hideEnded = false; state.onlyNewToday = false;
+    state.q = ''; state.category = 'all'; state.time = 'all'; state.onlyNoLogin = false; state.hideEnded = true; state.onlyNewToday = false;
     var search = $('#searchInput'); if (search) search.value = '';
     var clear = $('#searchClear'); if (clear) clear.hidden = true;
-    var hideEnded = $('#hideEnded'); if (hideEnded) hideEnded.checked = false;
+    var hideEnded = $('#hideEnded'); if (hideEnded) hideEnded.checked = true;
     var noLogin = $('#onlyNoLogin'); if (noLogin) noLogin.checked = false;
     var newTodayToggle = $('#onlyNewToday'); if (newTodayToggle) newTodayToggle.checked = false;
-    safeSet(HIDE_KEY, false);
+    safeSet(HIDE_KEY, true);
     renderList();
   }
 
