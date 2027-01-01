@@ -25,7 +25,7 @@ window.DEUKTEM_CONFIG = {
 
   /* ── 쿠팡 파트너스 ────────────────────────────────────────────────── */
   // true + COUPANG_PARTNERS_TAG 를 채우면 상세 모달 아래 추천 카드가 켜집니다.
-  // 확인된 제휴 링크(AFFILIATE_URL_MAP 또는 productKey 딥링크)에만 sponsored 가 붙습니다.
+  // 제휴 링크(AFFILIATE_URL_MAP·productKey 딥링크·lptag 검색 링크)에 sponsored 가 붙습니다.
   COUPANG_PARTNERS_ENABLED: true,
   // 쿠팡 파트너스 → 내 정보 → 계정관리 추적 코드(lptag). 예: "AF1234567"
   COUPANG_PARTNERS_TAG: "AF9746612",
@@ -36,8 +36,9 @@ window.DEUKTEM_CONFIG = {
     "https://link.coupang.com/re/AFFSDP?lptag={tag}&pageKey={productKey}",
   // 상품 id 별로 직접 발급받은 제휴 링크를 1:1 매핑합니다. (가장 우선 적용)
   AFFILIATE_URL_MAP: {},
-  // 상품이 없을 때 쓰는 쿠팡 일반 검색 URL (제휴 링크 아님 — sponsored 미적용)
-  COUPANG_SEARCH_TEMPLATE: "https://www.coupang.com/np/search?q={query}&channel=user",
+  // 상품이 없을 때 쓰는 쿠팡 검색 URL. lptag(파트너스 추적 코드)가 붙어 있어
+  // 제휴 링크로 동작하며 sponsored 가 적용됩니다. {tag} 는 아래 태그로 치환됩니다.
+  COUPANG_SEARCH_TEMPLATE: "https://www.coupang.com/np/search?q={query}&channel=user&lptag={tag}",
   // 응모 준비 맥락에서 자연스러운 추천 카드. COUPANG_PARTNERS_ENABLED=true 일 때만
   // 상세 모달에 '광고' 박스로 노출됩니다.
   AFFILIATE_ITEMS: [
@@ -73,6 +74,15 @@ window.DEUKTEM_CONFIG = {
       query: "스마트폰 그립톡",
       productKey: null
     }
+  ],
+
+  // 목록 인피드 광고(카드 12개마다 1개, 최대 3개) 전용 항목. 슬롯마다 회전해 3개씩 보여줍니다.
+  COUPANG_INFEED_ITEMS: [
+    { id: "gift-wrap", title: "선물 포장 용품", desc: "당첨 선물·기프티콘을 전할 때 쓰는 포장지·리본·쇼핑백.", emoji: "🎁", query: "선물 포장 용품", productKey: null },
+    { id: "storage-box", title: "수납 정리함·생활용품", desc: "경품과 생활용품을 한곳에 정리해 두기 좋은 수납함.", emoji: "🧺", query: "수납 정리함", productKey: null },
+    { id: "card-wallet", title: "기프티콘·쿠폰 보관 카드지갑", desc: "쿠폰과 카드를 한곳에 모아 두기 편한 카드지갑.", emoji: "👛", query: "카드 지갑", productKey: null },
+    { id: "power-bank", title: "보조배터리·무선충전기", desc: "마감 직전 응모 폼을 작성할 때 휴대전화 배터리 걱정을 덜어 주는 충전기.", emoji: "🔋", query: "보조배터리", productKey: null },
+    { id: "drip-coffee", title: "드립백·원두 홈카페 세트", desc: "커피 기프티콘을 기다리는 동안 집에서 즐기기 좋은 드립백·원두.", emoji: "☕", query: "드립백 커피", productKey: null }
   ],
 
   /* ── Google Analytics 4 ───────────────────────────────────────────── */
