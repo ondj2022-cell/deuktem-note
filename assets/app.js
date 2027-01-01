@@ -13,6 +13,8 @@
   var DN = window.DN || { toast: function () {}, copyText: function () { return Promise.resolve(); }, ensureAdsense: function () { return false; } };
 
   var BANNER_AD_EVERY = 8; // 카드 8개마다 인피드 광고 1개
+  var COUPANG_INFEED_EVERY = 12; // 쿠팡 파트너스 인피드: 카드 12개마다 1개
+  var COUPANG_INFEED_MAX = 3; // 한 화면 최대 3개
   var APP_KEY = CFG.APPLICATIONS_STORAGE_KEY || 'deuktemNote.applications.v1';
   var HIDE_KEY = CFG.HIDE_ENDED_STORAGE_KEY || 'deuktemNote.hideEnded.v1';
 
@@ -315,7 +317,15 @@
       };
     }
     if (item.query && CFG.COUPANG_SEARCH_TEMPLATE) {
-      return { url: CFG.COUPANG_SEARCH_TEMPLATE.replace('{query}', encodeURIComponent(item.query)), sponsored: false };
+      // lptag 가 붙은 검색 링크도 파트너스 제휴 링크다.
+      var sponsored = !!(CFG.COUPANG_PARTNERS_ENABLED && CFG.COUPANG_PARTNERS_TAG &&
+        CFG.COUPANG_SEARCH_TEMPLATE.indexOf('lptag=') !== -1);
+      return {
+        url: CFG.COUPANG_SEARCH_TEMPLATE
+          .replace('{query}', encodeURIComponent(item.query))
+          .replace('{tag}', encodeURIComponent(CFG.COUPANG_PARTNERS_TAG || '')),
+        sponsored: sponsored
+      };
     }
     return null;
   }
@@ -339,6 +349,38 @@
       '<div class="aff-grid">' + cards + '</div>' +
       '<p class="aff-disclosure partners-disclosure">' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
       '</section>';
+  }
+
+  // 목록 인피드 광고 자리: 카드 12개마다 1개, 최대 3개, 마지막 카드 뒤에는 넣지 않는다.
+  function coupangInfeedSlot(idx, total) {
+    var n = idx + 1;
+    if (n % COUPANG_INFEED_EVERY !== 0 || idx >= total - 1) return -1;
+    var slot = n / COUPANG_INFEED_EVERY - 1;
+    return slot < COUPANG_INFEED_MAX ? slot : -1;
+  }
+  function affiliateInfeedHtml(slot) {
+    if (!CFG.COUPANG_PARTNERS_ENABLED || !CFG.COUPANG_PARTNERS_TAG) return '';
+    var pool = Array.isArray(CFG.COUPANG_INFEED_ITEMS) && CFG.COUPANG_INFEED_ITEMS.length
+      ? CFG.COUPANG_INFEED_ITEMS : (CFG.AFFILIATE_ITEMS || []);
+    if (!pool.length) return '';
+    var start = ((slot % pool.length) + pool.length) % pool.length;
+    var picked = [];
+    for (var k = 0; k < Math.min(3, pool.length); k++) picked.push(pool[(start + k) % pool.length]);
+    var cards = picked.map(function (it) {
+      var link = affiliateHref(it);
+      if (!link) return '';
+      var rel = link.sponsored ? 'noopener noreferrer sponsored' : 'noopener noreferrer';
+      return '<a class="aff-card" href="' + esc(link.url) + '" target="_blank" rel="' + rel + '" data-affiliate="' + esc(it.id) + '">' +
+        '<span class="aff-emoji" aria-hidden="true">' + esc(it.emoji || '🛍️') + '</span>' +
+        '<span class="aff-body"><span class="aff-title">' + esc(it.title) + '</span></span>' +
+        '<span class="aff-go" aria-hidden="true">' + I.arrow + '</span></a>';
+    }).join('');
+    if (!cards) return '';
+    return '<aside class="aff-box aff-infeed" aria-label="광고 · 쿠팡 파트너스 추천 상품">' +
+      '<div class="aff-head"><h4>응모 준비물도 함께 보기</h4><span class="ad-tag">광고</span></div>' +
+      '<div class="aff-grid">' + cards + '</div>' +
+      '<p class="aff-disclosure partners-disclosure">' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
+      '</aside>';
   }
 
   /* ---------- 상태 버튼 묶음 ---------- */
@@ -413,6 +455,11 @@
     var html = '';
     list.forEach(function (ev, i) {
       html += cardHtml(ev);
+      var cpSlot = coupangInfeedSlot(i, list.length);
+      // 애드센스 인피드와 같은 자리(24번째 등)에서는 겹치지 않게 애드센스를 우선한다.
+      if (cpSlot >= 0 && !((i + 1) % BANNER_AD_EVERY === 0 && adConfigured('INFEED'))) {
+        html += affiliateInfeedHtml(cpSlot);
+      }
       if ((i + 1) % BANNER_AD_EVERY === 0 && (i + 1) < list.length) {
         var infeedAd = adSlotHtml('INFEED');
         if (infeedAd) html += '<div class="grid-ad-wrap">' + infeedAd + '</div>';
