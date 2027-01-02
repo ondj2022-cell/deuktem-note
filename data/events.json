@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "득템노트",
-    "title": "공짜 경품·이벤트 응모 노트 (2027-01-01 저녁 KST 스냅샷)",
-    "updatedAt": "2027-01-01T19:02:45+09:00",
-    "dateLabel": "2027년 1월 1일 금요일",
+    "title": "공짜 경품·이벤트 응모 노트 (2027-01-02 저녁 KST 스냅샷)",
+    "updatedAt": "2027-01-02T19:01:14+09:00",
+    "dateLabel": "2027년 1월 2일 토요일",
     "dataType": "snapshot",
-    "dataNotice": "2027-01-01 저녁(KST) 기준 각 기관의 공식 이벤트 페이지와 응모 폼을 확인해 정리한 참고용 스냅샷입니다. 마감 시각·경품·발표일은 주최 기관 사정에 따라 바뀔 수 있으니 응모 전 공식 페이지에서 한 번 더 확인하세요.",
-    "totalEvents": 48,
+    "dataNotice": "2027-01-02 저녁(KST) 기준 각 기관의 공식 이벤트 페이지와 응모 폼을 확인해 정리한 참고용 스냅샷입니다. 마감 시각·경품·발표일은 주최 기관 사정에 따라 바뀔 수 있으니 응모 전 공식 페이지에서 한 번 더 확인하세요.",
+    "totalEvents": 50,
     "sources": [
       {
         "name": "기관 공식 누리집 이벤트·공지 페이지",
@@ -68,36 +68,6 @@
     }
   ],
   "events": [
-    {
-      "id": "hallym-health-bingo-2027",
-      "title": "2027 새해맞이 건강습관 빙고 댓글 이벤트",
-      "org": "한림대학교의료원",
-      "category": "coffee",
-      "prize": "메가MGC커피 아이스 아메리카노",
-      "winnerCount": 50,
-      "drawType": "추첨",
-      "deadline": "2027-01-01T23:59:00+09:00",
-      "deadlineNote": null,
-      "announceDate": "2027-01-08",
-      "announceNote": null,
-      "minutes": 1,
-      "loginRequired": true,
-      "addressRequired": false,
-      "url": "https://www.instagram.com/p/DhFKxzuifkK/",
-      "hint": null,
-      "summary": "공식 인스타그램 게시물의 건강습관 빙고에서 한 줄을 골라 번호와 새해 포부를 댓글로 남기는 이벤트입니다. 50명에게 메가MGC커피 아이스 아메리카노를 추첨으로 보냅니다.",
-      "howTo": [
-        "한림대의료원 공식 인스타그램(@humc_health)을 팔로우합니다.",
-        "빙고 한 줄의 번호(예: 258)와 건강 포부를 댓글로 남깁니다."
-      ],
-      "tips": [
-        "마감이 2027년 1월 1일 오늘이라 바로 참여하세요.",
-        "발표는 2027년 1월 8일입니다."
-      ],
-      "caution": "인스타그램 계정으로 팔로우·댓글 작성이 필요합니다.",
-      "addedAt": "2027-01-01",
-      "checkedAt": "2027-01-01"
-    },
     {
       "id": "incheon-transit-highlights-survey",
       "title": "2026년 인천교통공사 Highlights Report 의견 조사",
@@ -365,6 +335,37 @@
       "caution": "개인정보 제3자 제공 동의(제공받는 자 ㈜상상오)가 필수입니다.",
       "addedAt": "2027-01-01",
       "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "spaceadd-ott-cinema-survey-2027",
+      "title": "직장인 OTT·영화관 트렌드 서베이",
+      "org": "스페이스애드",
+      "category": "coffee",
+      "prize": "메가MGC커피 아메리카노(HOT) 기프티콘",
+      "winnerCount": 100,
+      "drawType": "추첨",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-13",
+      "announceNote": "당첨자 개별 문자 발송",
+      "minutes": 3,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://smore.im/form/t9C1jqycK8",
+      "hint": null,
+      "summary": "직장인의 OTT 구독과 영화관 관람 패턴을 묻는 설문입니다. 로그인 없이 응답하면 100명 추첨으로 메가커피 아메리카노 기프티콘을 줍니다.",
+      "howTo": [
+        "스모어 설문 폼에 접속합니다.",
+        "OTT·영화 이용 문항에 답합니다.",
+        "이름·연락처를 입력하고 필수 동의 후 제출합니다."
+      ],
+      "tips": [
+        "공식 안내 기준 약 3분 분량입니다.",
+        "연락처를 잘못 적으면 경품을 받을 수 없으니 제출 전 확인하세요."
+      ],
+      "caution": "2027년 1월 5일 23:59 마감. 발표는 1월 13일 개별 문자 예정입니다.",
+      "addedAt": "2027-01-02",
+      "checkedAt": "2027-01-02"
     },
     {
       "deadlineNote": null,
@@ -722,6 +723,36 @@
       ],
       "caution": null,
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "kdca-seunggwan-scene-comment-2027",
+      "title": "〈전지적 승관 시점〉 명장면 댓글 이벤트",
+      "org": "질병관리청",
+      "category": "food",
+      "prize": "투썸플레이스 떠먹는 화이트 스초생",
+      "winnerCount": 40,
+      "drawType": "추첨",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": "2027-01-18",
+      "announceNote": null,
+      "minutes": 5,
+      "loginRequired": true,
+      "addressRequired": false,
+      "url": "https://youtu.be/j-cEICYqE5M",
+      "hint": null,
+      "summary": "질병관리청 유튜브 〈전지적 승관 시점〉 영상을 보고 인상 깊었던 장면의 시간과 이유를 댓글로 남기면 40명 추첨으로 투썸 케이크를 줍니다.",
+      "howTo": [
+        "공식 유튜브 영상을 시청합니다.",
+        "가장 인상 깊었던 장면의 시간과 이유를 영상 댓글로 남깁니다."
+      ],
+      "tips": [
+        "댓글 예시처럼 장면 시간(예: 01:23)과 이유를 함께 적으세요.",
+        "유튜브 커뮤니티 댓글은 참여로 인정되지 않습니다."
+      ],
+      "caution": "2027년 1월 10일 마감, 발표 1월 18일 예정. 반드시 영상에 댓글을 남겨야 합니다.",
+      "addedAt": "2027-01-02",
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "michuhol-restaurant-finder",
@@ -1346,6 +1377,37 @@
       "caution": null,
       "addedAt": "2027-01-01",
       "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "mpm-hrdb-detective-2027",
+      "title": "국민추천제 개편 누리집 탐정단 (오류·불편 제보)",
+      "org": "인사혁신처",
+      "category": "coffee",
+      "prize": "1만 원 상당 커피 쿠폰",
+      "winnerCount": 100,
+      "drawType": "추첨",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineNote": null,
+      "announceDate": null,
+      "announceNote": "2027년 2월 초 국민추천제 누리집 공지",
+      "minutes": 5,
+      "loginRequired": false,
+      "addressRequired": false,
+      "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/index.jsp?boardId=bbs_0000000000000020&category=&cntId=1932&mode=view",
+      "hint": null,
+      "summary": "새로워진 국민추천제 누리집을 써보고 오류·불편 사항이나 개선 의견을 제보하면 100명 추첨으로 1만 원 상당 커피 쿠폰을 줍니다.",
+      "howTo": [
+        "국민추천제 누리집(hrdb.go.kr/wepick)을 둘러봅니다.",
+        "공식 공지의 참여 서식을 작성합니다.",
+        "담당자 이메일로 서식을 제출합니다."
+      ],
+      "tips": [
+        "작동 오류, 이용 불편, 개선 제안 중 하나로 정리하면 좋습니다.",
+        "같은 내용을 여러 번 제출해도 추첨 기회는 늘지 않습니다."
+      ],
+      "caution": "2027년 1월 31일 마감. 비밀번호·인증번호·주민등록번호 등 개인정보는 적지 마세요.",
+      "addedAt": "2027-01-02",
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "kbch-biosafety-quiz-vol27-6",
